@@ -1,0 +1,27 @@
+# Ambientes/segredos
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# SO
+Thumbs.db
+.DS_Store
+
+# Dados/artefatos
+data/
+datasets/
+outputs/
+logs/
+*.log
+
+# Build
+dist/
+build/
